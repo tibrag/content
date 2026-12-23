@@ -43,7 +43,7 @@ Volwaardige Keuken met:
 
 {{< witregel >}}
 Het gebouw is ondergebracht in de Stichting Scouting Centrum Sneek.  
-Verhuurmogelijkheden van het gebouw kunnen op aanvraag worden gedaan door een mail te sturen naar scsgebruik@scoutingcentrumsneek.nl  
+Verhuurmogelijkheden van het gebouw kunnen op aanvraag worden gedaan door een mail te sturen naar scsgebruik@gmail.com  
 {{% /column %}}
 
 {{% column %}}
